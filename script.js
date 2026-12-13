@@ -1,23 +1,27 @@
-
 const languageButton = document.getElementById("language-btn");
 
-let currentLanguage = "es";
-
-function changeLanguage() {
-  currentLanguage = currentLanguage === "es" ? "en" : "es";
-
-  document.documentElement.lang = currentLanguage;
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
 
   document.querySelectorAll("[data-es][data-en]").forEach(element => {
-    element.textContent = element.getAttribute(
-      `data-${currentLanguage}`
-    );
+    element.textContent = element.getAttribute(`data-${lang}`);
   });
 
-  languageButton.textContent =
-    currentLanguage === "es" ? "EN" : "ES";
+  languageButton.textContent = lang === "es" ? "EN" : "ES";
+
+  try {
+    localStorage.setItem("lang", lang);
+  } catch (e) {
+  }
 }
 
-languageButton.addEventListener("click", changeLanguage);
+languageButton.addEventListener("click", () => {
+  setLanguage(document.documentElement.lang === "es" ? "en" : "es");
+});
 
-console.log("Portfolio successfully loaded!");
+let savedLanguage = "es";
+try {
+  savedLanguage = localStorage.getItem("lang") || "es";
+} catch (e) {}
+
+if (savedLanguage === "en") setLanguage("en");
