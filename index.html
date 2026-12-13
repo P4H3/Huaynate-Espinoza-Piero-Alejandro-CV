@@ -1,1 +1,389 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Portafolio personal de tecnología y programación. Formación, habilidades y proyectos.">
+
+  <meta name="theme-color" content="#080d1a">
+
+  <title>Mi portafolio | Tecnología y programación</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a class="logo" href="#inicio">DEV<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#sobre-mi" data-es="Sobre mí" data-en="About me">Sobre mí</a>
+        <a href="#formacion" data-es="Formación" data-en="Education">Formación</a>
+        <a href="#habilidades" data-es="Habilidades" data-en="Skills">Habilidades</a>
+        <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+        <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </div>
+
+      <button id="language-btn" class="language-btn"
+        aria-label="Cambiar idioma">EN</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INICIO -->
+
+    <section id="inicio" class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow"
+          data-es="BIENVENIDO A MI PORTAFOLIO"
+          data-en="WELCOME TO MY PORTFOLIO">
+          BIENVENIDO A MI PORTAFOLIO
+        </p>
+
+        <h1>
+          <span data-es="Hola, soy" data-en="Hello, I'm">Hola, soy</span>
+          <span class="highlight">TU NOMBRE</span>
+        </h1>
+
+        <h2 data-es="Estudiante de tecnología y programación"
+            data-en="Technology and programming student">
+          Estudiante de tecnología y programación
+        </h2>
+
+        <p class="hero-description"
+          data-es="Me interesa la tecnología, la programación y el desarrollo de soluciones digitales. Estoy construyendo mis conocimientos mediante el aprendizaje continuo y proyectos personales."
+          data-en="I'm interested in technology, programming and digital solutions. I'm developing my knowledge through continuous learning and personal projects.">
+          Me interesa la tecnología, la programación y el desarrollo
+          de soluciones digitales. Estoy construyendo mis conocimientos
+          mediante el aprendizaje continuo y proyectos personales.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn primary"
+            data-es="Ver mis proyectos"
+            data-en="View my projects">Ver mis proyectos</a>
+
+          <a href="#contacto" class="btn secondary"
+            data-es="Contactarme"
+            data-en="Contact me">Contactarme</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/TU-USUARIO"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+
+      </div>
+
+      <div class="photo-wrapper">
+        <div class="photo-frame">
+          <img src="assets/fotografia.jpg"
+               alt="Fotografía de presentación"
+               onerror="this.style.display='none'">
+          <span class="photo-placeholder">
+            YOUR PHOTO
+          </span>
+        </div>
+        <div class="photo-decoration"></div>
+      </div>
+
+    </section>
+
+    <!-- SOBRE MI -->
+
+    <section id="sobre-mi" class="section">
+
+      <div class="section-heading">
+        <span>01 / ABOUT</span>
+        <h2 data-es="Sobre mí" data-en="About me">Sobre mí</h2>
+      </div>
+
+      <div class="about-card">
+        <p data-es="Soy una persona interesada en la tecnología y la programación, con motivación por aprender, experimentar y desarrollar nuevas habilidades. Me gusta enfrentar desafíos, investigar soluciones y transformar ideas en proyectos."
+           data-en="I'm interested in technology and programming, motivated to learn, experiment and develop new skills. I enjoy facing challenges, researching solutions and turning ideas into projects.">
+          Soy una persona interesada en la tecnología y la programación,
+          con motivación por aprender, experimentar y desarrollar nuevas
+          habilidades. Me gusta enfrentar desafíos, investigar soluciones
+          y transformar ideas en proyectos.
+        </p>
+
+        <p data-es="Actualmente estoy fortaleciendo mis conocimientos y construyendo una base técnica que me permita crecer académica y profesionalmente."
+           data-en="I'm currently strengthening my knowledge and building a technical foundation to grow academically and professionally.">
+          Actualmente estoy fortaleciendo mis conocimientos y construyendo
+          una base técnica que me permita crecer académica y profesionalmente.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- FORMACION -->
+
+    <section id="formacion" class="section">
+
+      <div class="section-heading">
+        <span>02 / EDUCATION</span>
+        <h2 data-es="Formación académica" data-en="Education">
+          Formación académica
+        </h2>
+      </div>
+
+      <div class="timeline">
+
+        <article class="timeline-item">
+          <span class="timeline-date">20XX - ACTUALIDAD</span>
+          <h3 data-es="Nombre de tus estudios"
+              data-en="Name of your studies">
+            Nombre de tus estudios
+          </h3>
+          <p>Nombre de tu institución</p>
+          <p class="muted"
+             data-es="Descripción de tu formación."
+             data-en="Description of your education.">
+            Descripción de tu formación.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">20XX</span>
+          <h3 data-es="Curso o formación complementaria"
+              data-en="Additional course or training">
+            Curso o formación complementaria
+          </h3>
+          <p>Institución o plataforma</p>
+          <p class="muted"
+             data-es="Temas aprendidos."
+             data-en="Topics learned.">
+            Temas aprendidos.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- HABILIDADES -->
+
+    <section id="habilidades" class="section">
+
+      <div class="section-heading">
+        <span>03 / SKILLS</span>
+        <h2 data-es="Mis habilidades" data-en="My skills">
+          Mis habilidades
+        </h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <span class="skill-icon">⌘</span>
+          <h3>HTML</h3>
+          <p data-es="Estructura de páginas web."
+             data-en="Web page structure.">
+            Estructura de páginas web.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">◈</span>
+          <h3>CSS</h3>
+          <p data-es="Estilos y diseño web."
+             data-en="Web styling and design.">
+            Estilos y diseño web.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">JS</span>
+          <h3>JavaScript</h3>
+          <p data-es="Interactividad web."
+             data-en="Web interactivity.">
+            Interactividad web.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">⌁</span>
+          <h3>GitHub</h3>
+          <p data-es="Control de versiones y repositorios."
+             data-en="Version control and repositories.">
+            Control de versiones y repositorios.
+          </p>
+        </article>
+
+      </div>
+
+      <p class="note"
+         data-es="Nota: conserva únicamente las tecnologías que realmente conozcas y puedas explicar."
+         data-en="Note: only include technologies you actually know and can explain.">
+        Nota: conserva únicamente las tecnologías que realmente
+        conozcas y puedas explicar.
+      </p>
+
+    </section>
+
+    <!-- PROYECTOS -->
+
+    <section id="proyectos" class="section">
+
+      <div class="section-heading">
+        <span>04 / PROJECTS</span>
+        <h2 data-es="Mis proyectos" data-en="My projects">
+          Mis proyectos
+        </h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <span>HTML / CSS</span>
+          </div>
+
+          <h3 data-es="Mi currículum virtual"
+              data-en="My virtual resume">
+            Mi currículum virtual
+          </h3>
+
+          <p data-es="Página web personal desarrollada para presentar mi formación, habilidades y proyectos."
+             data-en="Personal website developed to showcase my education, skills and projects.">
+            Página web personal desarrollada para presentar
+            mi formación, habilidades y proyectos.
+          </p>
+
+          <a href="https://github.com/TU-USUARIO/mi-curriculum"
+             target="_blank" rel="noopener noreferrer"
+             data-es="Ver repositorio ↗"
+             data-en="View repository ↗">
+            Ver repositorio ↗
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <span>TECNOLOGÍA</span>
+          </div>
+
+          <h3 data-es="Próximo proyecto"
+              data-en="Upcoming project">
+            Próximo proyecto
+          </h3>
+
+          <p data-es="Aquí presentaré un nuevo proyecto personal o académico."
+             data-en="Here I will showcase a new personal or academic project.">
+            Aquí presentaré un nuevo proyecto personal o académico.
+          </p>
+
+          <a href="#contacto"
+             data-es="Más información"
+             data-en="More information">
+            Más información
+          </a>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- CERTIFICACIONES -->
+
+    <section id="certificaciones" class="section">
+
+      <div class="section-heading">
+        <span>05 / CERTIFICATES</span>
+        <h2 data-es="Certificaciones y cursos"
+            data-en="Certificates and courses">
+          Certificaciones y cursos
+        </h2>
+      </div>
+
+      <div class="about-card">
+        <p data-es="Aquí añadiré mis cursos, certificaciones y actividades de formación complementaria."
+           data-en="Here I will add my courses, certificates and additional training activities.">
+          Aquí añadiré mis cursos, certificaciones y actividades
+          de formación complementaria.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- IDIOMAS -->
+
+    <section id="idiomas" class="section">
+
+      <div class="section-heading">
+        <span>06 / LANGUAGES</span>
+        <h2 data-es="Idiomas" data-en="Languages">Idiomas</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <h3 data-es="Español" data-en="Spanish">Español</h3>
+          <p data-es="Nivel nativo, si corresponde."
+             data-en="Native level, if applicable.">
+            Nivel nativo, si corresponde.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 data-es="Inglés" data-en="English">Inglés</h3>
+          <p data-es="Indica tu nivel real."
+             data-en="State your actual level.">
+            Indica tu nivel real.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="section contact-section">
+
+      <div class="section-heading">
+        <span>07 / CONTACT</span>
+        <h2 data-es="Conectemos" data-en="Let's connect">
+          Conectemos
+        </h2>
+      </div>
+
+      <p data-es="Estoy construyendo mi camino en el mundo tecnológico y abierto a oportunidades de aprendizaje y colaboración."
+         data-en="I'm building my path in technology and open to learning and collaboration opportunities.">
+        Estoy construyendo mi camino en el mundo tecnológico
+        y abierto a oportunidades de aprendizaje y colaboración.
+      </p>
+
+      <a class="btn primary"
+         href="https://github.com/TU-USUARIO"
+         target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 · MI PORTAFOLIO</p>
+    <p data-es="Diseñado y desarrollado con curiosidad y aprendizaje."
+       data-en="Designed and developed through curiosity and learning.">
+      Diseñado y desarrollado con curiosidad y aprendizaje.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
