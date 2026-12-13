@@ -4,354 +4,206 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description"
-    content="Portafolio personal de Piero Alejandro Huaynate Espinoza, estudiante de Inteligencia Artificial en la UNMSM.">
-
+  <title>Piero Huaynate | Portafolio</title>
+  <meta name="description" content="Portafolio de Piero Alejandro Huaynate Espinoza, estudiante de Inteligencia Artificial en la UNMSM.">
   <meta name="theme-color" content="#080d1a">
 
-  <title>Piero Alejandro Huaynate Espinoza | Portafolio</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piero Huaynate | Portafolio">
+  <meta property="og:description" content="Estudiante de Inteligencia Artificial en la UNMSM. Proyectos, habilidades y contacto.">
 
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080d1a'/%3E%3Ctext x='50' y='66' font-size='48' font-family='Arial' font-weight='800' text-anchor='middle' fill='%2300e5ff'%3EPH%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
   <header class="header">
     <nav class="navbar">
-      <a class="logo" href="#inicio">DEV<span>.</span></a>
+      <a class="logo" href="#inicio">PH<span>.</span></a>
 
       <div class="nav-links">
         <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
-        <a href="#sobre-mi" data-es="Sobre mí" data-en="About me">Sobre mí</a>
+        <a href="#sobre-mi" data-es="Sobre mí" data-en="About">Sobre mí</a>
         <a href="#formacion" data-es="Formación" data-en="Education">Formación</a>
         <a href="#habilidades" data-es="Habilidades" data-en="Skills">Habilidades</a>
         <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
         <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
       </div>
 
-      <button id="language-btn" class="language-btn"
-        aria-label="Cambiar idioma">EN</button>
+      <button id="language-btn" class="language-btn" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </header>
 
   <main>
 
     <!-- INICIO -->
-
     <section id="inicio" class="hero">
-
       <div class="hero-content">
-
-        <p class="eyebrow"
-          data-es="BIENVENIDO A MI PORTAFOLIO"
-          data-en="WELCOME TO MY PORTFOLIO">
-          BIENVENIDO A MI PORTAFOLIO
-        </p>
-
         <h1>
-          <span data-es="Hola, soy" data-en="Hello, I'm">Hola, soy</span>
-          <span class="highlight">PIERO ALEJANDRO<br>HUAYNATE ESPINOZA</span>
+          <span data-es="Hola, soy" data-en="Hi, I'm">Hola, soy</span>
+          <span class="highlight">Piero</span>
         </h1>
 
-        <h2 data-es="Estudiante de Inteligencia Artificial (EPIA) — UNMSM"
-            data-en="Artificial Intelligence student (EPIA) — UNMSM">
-          Estudiante de Inteligencia Artificial (EPIA) — UNMSM
+        <h2 data-es="Estudiante de Inteligencia Artificial en la UNMSM"
+            data-en="Artificial Intelligence student at UNMSM">
+          Estudiante de Inteligencia Artificial en la UNMSM
         </h2>
 
         <p class="hero-description"
-          data-es="Soy estudiante de la Universidad Nacional Mayor de San Marcos (UNMSM), en la Facultad de Ingeniería de Sistemas e Informática (FISI), donde curso la carrera de Inteligencia Artificial (EPIA). Actualmente estoy en el segundo ciclo académico (2026-II) y me interesa seguir desarrollando mis conocimientos en tecnología y programación."
-          data-en="I am a student at the National University of San Marcos (UNMSM), in the Faculty of Systems and Informatics Engineering (FISI), pursuing Artificial Intelligence (EPIA). I am currently in my second academic semester (2026-II) and interested in continuing to develop my knowledge of technology and programming.">
-          Soy estudiante de la Universidad Nacional Mayor de San Marcos (UNMSM), en la Facultad de Ingeniería de Sistemas e Informática (FISI), donde curso la carrera de Inteligencia Artificial (EPIA). Actualmente estoy en el segundo ciclo académico (2026-II) y me interesa seguir desarrollando mis conocimientos en tecnología y programación.
+           data-es="Me gusta programar y aprender haciendo proyectos."
+           data-en="I like to code and learn by building projects.">
+          Me gusta programar y aprender haciendo proyectos.
         </p>
 
         <div class="hero-buttons">
-          <a href="#proyectos" class="btn primary"
-            data-es="Ver mis proyectos"
-            data-en="View my projects">Ver mis proyectos</a>
-
-          <a href="#contacto" class="btn secondary"
-            data-es="Contactarme"
-            data-en="Contact me">Contactarme</a>
+          <a href="#proyectos" class="btn primary" data-es="Ver proyectos" data-en="View projects">Ver proyectos</a>
+          <a href="#contacto" class="btn secondary" data-es="Contacto" data-en="Contact">Contacto</a>
         </div>
-
-        <div class="social-links">
-          <a href="https://github.com/P4H3"
-             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-
       </div>
 
       <div class="photo-wrapper">
         <div class="photo-frame">
-          <img src="assets/fotografia.jpg"
-               alt="Fotografía de presentación"
-               onerror="this.style.display='none'">
-          <span class="photo-placeholder">
-            YOUR PHOTO
-          </span>
+          <img src="assets/fotografia.jpg" alt="Foto de Piero" onerror="this.style.display='none'">
+          <span class="photo-placeholder">Foto</span>
         </div>
         <div class="photo-decoration"></div>
       </div>
-
     </section>
 
     <!-- SOBRE MI -->
-
     <section id="sobre-mi" class="section">
-
       <div class="section-heading">
-        <span>01 / ABOUT</span>
         <h2 data-es="Sobre mí" data-en="About me">Sobre mí</h2>
       </div>
 
       <div class="about-card">
-        <p data-es="Soy estudiante de la Universidad Nacional Mayor de San Marcos (UNMSM), perteneciente a la Facultad de Ingeniería de Sistemas e Informática (FISI). Curso la carrera de Inteligencia Artificial (EPIA) y actualmente me encuentro en el segundo ciclo académico (2026-II)."
-           data-en="I am a student at the National University of San Marcos (UNMSM), part of the Faculty of Systems and Informatics Engineering (FISI). I am pursuing Artificial Intelligence (EPIA) and currently in my second academic semester (2026-II).">
-          Soy estudiante de la Universidad Nacional Mayor de San Marcos (UNMSM), perteneciente a la Facultad de Ingeniería de Sistemas e Informática (FISI). Curso la carrera de Inteligencia Artificial (EPIA) y actualmente me encuentro en el segundo ciclo académico (2026-II).
-        </p>
-
-        <p data-es="Me interesa la tecnología, la programación y el aprendizaje continuo. Busco fortalecer mis conocimientos y desarrollar proyectos que me permitan crecer académica y profesionalmente."
-           data-en="I am interested in technology, programming and continuous learning. I aim to strengthen my knowledge and develop projects that help me grow academically and professionally.">
-          Me interesa la tecnología, la programación y el aprendizaje continuo. Busco fortalecer mis conocimientos y desarrollar proyectos que me permitan crecer académica y profesionalmente.
+        <p data-es="Me interesa la tecnología, la programación y el aprendizaje continuo. Busco desarrollar proyectos que me permitan crecer académica y profesionalmente."
+           data-en="I'm interested in technology, programming and continuous learning. I want to build projects that help me grow academically and professionally.">
+          Me interesa la tecnología, la programación y el aprendizaje continuo. Busco desarrollar proyectos que me permitan crecer académica y profesionalmente.
         </p>
       </div>
-
     </section>
 
     <!-- FORMACION -->
-
     <section id="formacion" class="section">
-
       <div class="section-heading">
-        <span>02 / EDUCATION</span>
-        <h2 data-es="Formación académica" data-en="Education">
-          Formación académica
-        </h2>
+        <h2 data-es="Formación" data-en="Education">Formación</h2>
       </div>
 
       <div class="timeline">
-
         <article class="timeline-item">
-          <span class="timeline-date">2026-II · SEGUNDO CICLO</span>
-          <h3 data-es="Inteligencia Artificial (EPIA)"
-              data-en="Artificial Intelligence (EPIA)">
-            Inteligencia Artificial (EPIA)
-          </h3>
-          <p>Universidad Nacional Mayor de San Marcos (UNMSM)</p>
-          <p class="muted"
-             data-es="Facultad de Ingeniería de Sistemas e Informática (FISI). Estudiante de segundo ciclo."
-             data-en="Faculty of Systems and Informatics Engineering (FISI). Second-semester student.">
-            Facultad de Ingeniería de Sistemas e Informática (FISI). Estudiante de segundo ciclo.
-          </p>
+          <span class="timeline-date">2026</span>
+          <h3 data-es="Inteligencia Artificial" data-en="Artificial Intelligence">Inteligencia Artificial</h3>
+          <p>UNMSM · FISI</p>
         </article>
-
-
       </div>
-
     </section>
 
     <!-- HABILIDADES -->
-
     <section id="habilidades" class="section">
-
       <div class="section-heading">
-        <span>03 / SKILLS</span>
-        <h2 data-es="Mis habilidades" data-en="My skills">
-          Mis habilidades
-        </h2>
+        <h2 data-es="Habilidades" data-en="Skills">Habilidades</h2>
       </div>
 
       <div class="skills-grid">
-
         <article class="skill-card">
           <span class="skill-icon">Py</span>
           <h3>Python</h3>
-          <p data-es="Lenguaje de programación."
-             data-en="Programming language.">
-            Lenguaje de programación.
-          </p>
         </article>
 
         <article class="skill-card">
-          <span class="skill-icon">C++</span>
-          <h3>C/C++</h3>
-          <p data-es="Lenguajes de programación."
-             data-en="Programming languages.">
-            Lenguajes de programación.
-          </p>
+          <span class="skill-icon">C</span>
+          <h3>C / C++</h3>
         </article>
 
-      </div>
+        <article class="skill-card">
+          <span class="skill-icon">&lt;/&gt;</span>
+          <h3>HTML · CSS · JS</h3>
+        </article>
 
+        <article class="skill-card">
+          <span class="skill-icon">Git</span>
+          <h3>Git y GitHub</h3>
+        </article>
+      </div>
     </section>
 
     <!-- PROYECTOS -->
-
     <section id="proyectos" class="section">
-
       <div class="section-heading">
-        <span>04 / PROJECTS</span>
-        <h2 data-es="Mis proyectos" data-en="My projects">
-          Mis proyectos
-        </h2>
+        <h2 data-es="Proyectos" data-en="Projects">Proyectos</h2>
       </div>
 
       <div class="projects-grid">
 
         <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">01</span>
-            <span>HTML / CSS</span>
-          </div>
-
-          <h3 data-es="Mi currículum virtual"
-              data-en="My virtual resume">
-            Mi currículum virtual
-          </h3>
-
-          <p data-es="Página web personal desarrollada para presentar mi formación, habilidades y proyectos."
-             data-en="Personal website developed to showcase my education, skills and projects.">
-            Página web personal desarrollada para presentar
-            mi formación, habilidades y proyectos.
+          <div class="project-top"><span>HTML · CSS · JS</span></div>
+          <h3 data-es="Mi currículum virtual" data-en="My virtual resume">Mi currículum virtual</h3>
+          <p data-es="Esta página: mi formación, habilidades y proyectos."
+             data-en="This site: my education, skills and projects.">
+            Esta página: mi formación, habilidades y proyectos.
           </p>
-
           <a href="https://github.com/P4H3/Huaynate-Espinoza-Piero-Alejandro-CV"
              target="_blank" rel="noopener noreferrer"
-             data-es="Ver repositorio ↗"
-             data-en="View repository ↗">
-            Ver repositorio ↗
-          </a>
+             data-es="Ver código" data-en="View code">Ver código</a>
         </article>
 
         <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">02</span>
-            <span>TECNOLOGÍA</span>
-          </div>
-
-          <h3 data-es="Próximo proyecto"
-              data-en="Upcoming project">
-            Próximo proyecto
-          </h3>
-
-          <p data-es="Aquí presentaré un nuevo proyecto personal o académico."
-             data-en="Here I will showcase a new personal or academic project.">
-            Aquí presentaré un nuevo proyecto personal o académico.
+          <div class="project-top"><span>Estructuras Discretas</span></div>
+          <h3 data-es="Calculadora transparente" data-en="Transparent calculator">Calculadora transparente</h3>
+          <p data-es="Calculadora que muestra cómo resuelve cada operación: árbol de expresión, recorridos, pila y gramática."
+             data-en="A calculator that shows how it solves each operation: expression tree, traversals, stack and grammar.">
+            Calculadora que muestra cómo resuelve cada operación: árbol de expresión, recorridos, pila y gramática.
           </p>
-
-          <a href="#contacto"
-             data-es="Más información"
-             data-en="More information">
-            Más información
-          </a>
+          <!-- Cuando quieras, agrega aquí el enlace a la app:
+          <a href="URL-DE-TU-APP" target="_blank" rel="noopener noreferrer"
+             data-es="Ver proyecto" data-en="View project">Ver proyecto</a> -->
         </article>
 
       </div>
-
     </section>
 
-    <!-- CERTIFICACIONES -->
+    <!--
+      IDIOMAS y CERTIFICACIONES: agrégalos cuando tengas el dato real.
+      Ejemplo de idiomas (cópialo antes de </main> y pon tu nivel):
 
-    <section id="certificaciones" class="section">
-
-      <div class="section-heading">
-        <span>05 / CERTIFICATES</span>
-        <h2 data-es="Certificaciones y cursos"
-            data-en="Certificates and courses">
-          Certificaciones y cursos
-        </h2>
-      </div>
-
-      <div class="about-card">
-        <p data-es="Aquí añadiré mis cursos, certificaciones y actividades de formación complementaria."
-           data-en="Here I will add my courses, certificates and additional training activities.">
-          Aquí añadiré mis cursos, certificaciones y actividades
-          de formación complementaria.
-        </p>
-      </div>
-
-    </section>
-
-    <!-- IDIOMAS -->
-
-    <section id="idiomas" class="section">
-
-      <div class="section-heading">
-        <span>06 / LANGUAGES</span>
-        <h2 data-es="Idiomas" data-en="Languages">Idiomas</h2>
-      </div>
-
-      <div class="skills-grid">
-
-        <article class="skill-card">
-          <h3 data-es="Español" data-en="Spanish">Español</h3>
-          <p data-es="Nivel nativo, si corresponde."
-             data-en="Native level, if applicable.">
-            Nivel nativo, si corresponde.
-          </p>
-        </article>
-
-        <article class="skill-card">
-          <h3 data-es="Inglés" data-en="English">Inglés</h3>
-          <p data-es="Indica tu nivel real."
-             data-en="State your actual level.">
-            Indica tu nivel real.
-          </p>
-        </article>
-
-      </div>
-
-    </section>
+      <section id="idiomas" class="section">
+        <div class="section-heading"><h2 data-es="Idiomas" data-en="Languages">Idiomas</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><h3>Español</h3><p>Nativo</p></article>
+          <article class="skill-card"><h3>Inglés</h3><p>Tu nivel</p></article>
+        </div>
+      </section>
+    -->
 
     <!-- CONTACTO -->
-
     <section id="contacto" class="section contact-section">
-
       <div class="section-heading">
-        <span>07 / CONTACT</span>
-        <h2 data-es="Conectemos" data-en="Let's connect">
-          Conectemos
-        </h2>
+        <h2 data-es="Contacto" data-en="Contact">Contacto</h2>
       </div>
 
-      <p data-es="Estoy construyendo mi camino en el mundo tecnológico y abierto a oportunidades de aprendizaje y colaboración."
-         data-en="I'm building my path in technology and open to learning and collaboration opportunities.">
-        Estoy construyendo mi camino en el mundo tecnológico
-        y abierto a oportunidades de aprendizaje y colaboración.
-      </p>
-
       <p class="contact-email">
-        <span data-es="Correo electrónico:" data-en="Email:">Correo electrónico:</span>
         <a href="mailto:pierohuaynateespinoza@gmail.com">pierohuaynateespinoza@gmail.com</a>
       </p>
 
       <div class="hero-buttons">
-        <a class="btn primary"
-           href="https://www.linkedin.com/in/piero-alejandro-huaynate-espinoza-9a7126406"
-           target="_blank" rel="noopener noreferrer">
-          LinkedIn ↗
-        </a>
-
-        <a class="btn secondary"
-           href="https://github.com/P4H3"
-           target="_blank" rel="noopener noreferrer">
-          GitHub ↗
-        </a>
+        <a class="btn primary" href="https://www.linkedin.com/in/piero-alejandro-huaynate-espinoza-9a7126406"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn secondary" href="https://github.com/P4H3"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
-
     </section>
 
   </main>
 
   <footer>
-    <p>© 2026 · PIERO ALEJANDRO HUAYNATE ESPINOZA</p>
-    <p data-es="Diseñado y desarrollado con curiosidad y aprendizaje."
-       data-en="Designed and developed through curiosity and learning.">
-      Diseñado y desarrollado con curiosidad y aprendizaje.
-    </p>
+    <p>© 2026 Piero Huaynate</p>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
